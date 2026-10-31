@@ -1,0 +1,67 @@
+export const products = [
+  {
+    category: 'Communication infrastructure',
+    name: 'ReniMail',
+    description: 'High-throughput email delivery powered by intelligent routing and deliverability systems.',
+    modules: [
+      { label: 'Message', icon: 'message' },
+      { label: 'Routing', icon: 'routing' },
+      { label: 'Reputation', icon: 'reputation' },
+      { label: 'Delivery', icon: 'delivery' },
+    ],
+    active: 1,
+    to: '/products/renimail',
+  },
+  {
+    category: 'Programmable finance',
+    name: 'ReniTrust',
+    description: 'Programmable multi-party escrow with deterministic state-machine settlement and automated verification.',
+    modules: [
+      { label: 'Party (A)', icon: 'party' },
+      { label: 'Escrow', icon: 'escrow' },
+      { label: 'Verification', icon: 'verification' },
+      { label: 'State transition', icon: 'transition' },
+    ],
+    active: 3,
+    to: '/products#renitrust',
+  },
+  {
+    category: 'Infrastructure intelligence',
+    name: 'WatchDog',
+    description: 'Daemon-level network telemetry and autonomous anomaly mitigation for Linux.',
+    modules: [
+      { label: 'Traffic', icon: 'traffic' },
+      { label: 'Packets', icon: 'packets' },
+      { label: 'Telemetry', icon: 'telemetry' },
+      { label: 'Anomaly', icon: 'anomaly' },
+    ],
+    active: 3,
+    to: '/products#watchdog',
+  },
+  {
+    category: 'Workforce intelligence',
+    name: 'Zofu',
+    description: 'Intelligent workforce operations built around structured, explainable decisions.',
+    modules: [
+      { label: 'Candidate data', icon: 'candidate' },
+      { label: 'Semantic matching', icon: 'matching' },
+      { label: 'Automated screening', icon: 'screening' },
+      { label: 'Decision support', icon: 'decision' },
+    ],
+    active: 1,
+    to: '/products#zofu',
+  },
+  {
+    category: 'Operational assurance',
+    name: 'ValSafe',
+    description: 'Operational and compliance workflows that turn validation into reliable decisions.',
+    modules: [
+      { label: 'Data', icon: 'data' },
+      { label: 'Validation', icon: 'validation' },
+      { label: 'Compliance', icon: 'compliance' },
+      { label: 'Operational decision', icon: 'operational' },
+    ],
+    active: 3,
+    to: '/products#valsafe',
+  },
+]
