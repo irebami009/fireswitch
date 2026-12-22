@@ -2,13 +2,11 @@ import { useState } from 'react'
 import { Link, NavLink } from 'react-router-dom'
 import fireswitchLogo from '../assets/images/Fireswitch Logo 2 (1).png'
 
-// Add a page by changing its `to` value (for example, `/products`).
-// Hash links deliberately point home so they also work from other pages.
 const navigation = [
   { label: 'Products', to: '/products' },
   { label: 'Engineering', to: '/engineering' },
   { label: 'Architecture', to: '/architecture' },
-  { label: 'Company', to: '/#company', section: true },
+  { label: 'About', to: '/about' },
 ]
 
 const navLinkClassName = ({ isActive }) =>

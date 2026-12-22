@@ -1,5 +1,6 @@
 import { Route, Routes } from 'react-router-dom'
 import Architecture from './pages/Architecture'
+import AboutPage from './pages/AboutPage'
 import Engineer from './pages/Engineer'
 import HomePage from './pages/HomePage'
 import ProductPage from './pages/ProductPage'
@@ -22,6 +23,7 @@ const App = () => {
           <Route path="/products" element={<ProductPage />} />
           <Route path="/products/renimail" element={<ReniMail />} />
           <Route path="/architecture" element={<Architecture />} />
+          <Route path="/about" element={<AboutPage />} />
           <Route path="/partnership" element={<PartnerShip />} />
         </Routes>
 
